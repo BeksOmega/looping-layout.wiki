@@ -12,7 +12,7 @@ The childClosestToMiddle ViewPicker is the default ViewPicker. If you do not exp
 
 It returns the view (associated with the given adapter index) whose middle is closest to the middle of the layout.
 
-[TODO: Add image of picking a view]
+[TODO: Add image of picking a view. [#21](https://github.com/BeksOmega/looping-layout/issues/21)]
 
 ### childClosestToAnchorEdge
 
@@ -20,7 +20,7 @@ This ViewPicker returns the view (associated with the given adapter index) that 
 
 The "anchor edge" is the edge where the view with the 0 adapter index was initially laid out. For example, in a default vertical layout, the anchor edge would be the top. In a reversed vertical layout, the anchor edge would be the bottom.
 
-[TODO: Add image of picking a view]
+[TODO: Add image of picking a view. [#21](https://github.com/BeksOmega/looping-layout/issues/21)]
 
 ## Creating a custom view picker
 
