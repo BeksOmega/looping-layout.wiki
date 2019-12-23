@@ -2,8 +2,8 @@ This wiki gathers information about the Looping Layout Project. It is meant to b
 
 ### Want to add this library to your app?
 * [Getting started](https://github.com/BeksOmega/looping-layout/blob/master/README.md#star2-setup)
-* How to write a ViewPicker
-* How to write a DirectionalDecider
+* [ViewPickers](https://github.com/BeksOmega/looping-layout/wiki/ViewPickers)
+* [DirectionalDeciders](https://github.com/BeksOmega/looping-layout/wiki/DirectionalDeciders)
 
 ### Want to contribute?
 * [Contribution guide](https://github.com/BeksOmega/looping-layout/blob/master/.github/CONTRIBUTING.md)
@@ -11,5 +11,5 @@ This wiki gathers information about the Looping Layout Project. It is meant to b
   * [Google's guide](https://developer.android.com/guide/topics/ui/layout/recyclerview#modifying-layout)
   * [API Reference](https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.LayoutManager.html)
   * [Helpful guide by inThePocket](https://developer.inthepocket.mobi/2017/01/04/android-layoutmanager-part-1/)
-* Challenges of creating a looping LayoutManager
-* Directional conversion system
+* [Challenges of creating a looping LayoutManager](https://github.com/BeksOmega/looping-layout/wiki/Challenges-of-creating-a-looping-LayoutManager)
+* [Directional conversion system](https://github.com/BeksOmega/looping-layout/wiki/Directional-conversion-system)
