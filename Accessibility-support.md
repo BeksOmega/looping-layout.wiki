@@ -22,3 +22,20 @@ As you can see from the video above TalkBack reads out the range of views that a
 In the above case, items 6, 7, 1, and 2 are being shown, which TalkBack communicates as "showing items 6 through 2 of 7". This is confusing if you're only hearing it read, and are unable to see the state of the screen.
 
 One way to combat this is to simply replace the LoopingLayoutManager with a LinearLayoutManager if you detect that the user is in TalkBack mode. This can be done by adding the following code to your onCreate function:
+```kotlin
+class MyActivity : AppCompatActivity() {
+    private lateinit var mLayoutManager: RecyclerView.LayoutManager
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        val service = applicationContext.getSystemService(Context.ACCESSIBILITY_SERVICE) as AccessibilityManager
+        val touchEnabled = service.isEnabled && service.isTouchExplorationEnabled
+        mLayoutManager = if (touchEnabled) {
+            LinearLayoutManager(this, RecyclerView.HORIZONTAL, false)
+        } else {
+            LoopingLayoutManager(this, RecyclerView.HORIZONTAL, false)
+        }
+
+        // etc...
+   }
+}
+```
