@@ -2,8 +2,10 @@ This wiki gathers information about the Looping Layout Project. It is meant to b
 
 ### Want to add this library to your app?
 * [Getting started](https://github.com/BeksOmega/looping-layout/blob/master/README.md#star2-setup)
+* [SnapHelpers](https://github.com/BeksOmega/looping-layout/wiki/Snap-helpers)
 * [ViewPickers](https://github.com/BeksOmega/looping-layout/wiki/ViewPickers)
 * [DirectionalDeciders](https://github.com/BeksOmega/looping-layout/wiki/DirectionalDeciders)
+* [Accessibility support](https://github.com/BeksOmega/looping-layout/wiki/Accessibility-support)
 
 ### Want to contribute?
 * [Contribution guide](https://github.com/BeksOmega/looping-layout/blob/master/.github/CONTRIBUTING.md)
