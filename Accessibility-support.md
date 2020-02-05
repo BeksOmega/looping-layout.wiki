@@ -18,8 +18,9 @@ If you do not have the available time to devote to accessibility, you can rest a
 
 As you can see from the video above TalkBack reads out the range of views that are currently visible. This can cause some problems for the LoopingLayoutManager specifically:
 
+[TalkBack Odd Behavior Video Download](https://raw.githubusercontent.com/wiki/BeksOmega/looping-layout/images/accessibility-support/talk-back-broken.mp4)
 
-In the above case, items 6, 7, 1, and 2 are being shown, which TalkBack communicates as "showing items 6 through 2 of 7". This is confusing if you're only hearing it read, and are unable to see the state of the screen.
+In the above case, items 5, 6, 7, 1, and 2 are being shown, which TalkBack communicates as "showing items 5 to 2 of 7". This is confusing if you're only hearing it read, and are unable to see the state of the screen.
 
 One way to combat this is to simply replace the LoopingLayoutManager with a LinearLayoutManager if you detect that the user is in TalkBack mode. This can be done by adding the following code to your onCreate function:
 ```kotlin
@@ -39,3 +40,8 @@ class MyActivity : AppCompatActivity() {
    }
 }
 ```
+The example is written in Kotlin.
+
+## Voice Access
+
+Voice Access allows motor impared users to navigate applications using voice commands. This is functionality is automatically supported, and is compatible with the LoopingLayoutManager. Developers implementing the LoopingLayoutManager in their application do not need to do any extra work to support Voice Access.
