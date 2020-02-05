@@ -8,13 +8,16 @@ Read about [Testing your app's Talkback accessibility](https://developer.android
 
 ### Default support
 
-The LoopingLayoutManager supports all relevant TalkBack actions. Including selecting views and scrolling the layout:
+The LoopingLayoutManager supports all relevant TalkBack actions. Including selecting views and scrolling the layout.
+
+[TalkBack Example Video Download](https://raw.githubusercontent.com/wiki/BeksOmega/looping-layout/images/accessibility-support/talk-back-vid.mp4)
 
 If you do not have the available time to devote to accessibility, you can rest assured that the LoopingLayoutManager will be usable for blind and visually impared users.
 
 ### Better support
 
 As you can see from the video above TalkBack reads out the range of views that are currently visible. This can cause some problems for the LoopingLayoutManager specifically:
+
 
 In the above case, items 6, 7, 1, and 2 are being shown, which TalkBack communicates as "showing items 6 through 2 of 7". This is confusing if you're only hearing it read, and are unable to see the state of the screen.
 
